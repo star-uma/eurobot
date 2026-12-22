@@ -6,7 +6,8 @@ Este repositorio actúa como el punto central de coordinación y gestión para e
 
 Todo el seguimiento de tareas, asignación de responsabilidades y estado actual del desarrollo se gestiona a través de nuestro tablero global:
 * [Tablero Kanban Global de Eurobot 2027](https://github.com/orgs/star-uma/projects/40)
-
+Inventario:
+* [Inventario excel](https://docs.google.com/spreadsheets/d/1CXJ-prXIASvRNqBoacw31oG_QoxiFVKlByrRNNJ1Jx4/edit?usp=sharing)
 ## 🚀 Guía de Inicio Rápido (Full Stack)
 
 Si eres un gestor o un desarrollador que necesita acceso a todo el ecosistema (Hardware, Software, Firmware y Docs), sigue estos pasos:
